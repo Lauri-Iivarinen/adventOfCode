@@ -2,4 +2,5 @@
 2023/node_modules/
 2025/input.txt
 2025/inputt.txt
+*.txt
 __pycache__
